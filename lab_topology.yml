@@ -1,0 +1,21 @@
+devices:
+  - name: R1
+    host: 192.168.1.101
+    username: student
+    password: Meilab123
+    port: 22
+    type: cisco_ios
+
+  - name: R2
+    host: 192.168.1.102
+    username: student
+    password: Meilab123
+    port: 22
+    type: cisco_ios
+
+  - name: R3
+    host: 192.168.1.103
+    username: student
+    password: Meilab123
+    port: 22
+    type: cisco_ios

@@ -1,0 +1,26 @@
+no ip domain lookup
+hostname {{ device.name }}
+
+line con 0
+ logging synchronous
+exit
+
+interface loopback 0
+ ip address {{ device.loopback_ip }} 255.255.255.255
+ no shutdown
+
+interface GigabitEthernet1
+ no shutdown
+
+router rip
+ version 2
+ no auto-summary
+ network 155.1.0.0
+ network 150.1.0.0
+exit
+
+line vty 0 4
+ password inwk
+ login
+ transport input all
+exit
